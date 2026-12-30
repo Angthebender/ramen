@@ -1,46 +1,36 @@
-# Getting Started with Create React App
+# Ramenew
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Hand-drawn ramen recipes with real amounts, clear steps and weeknight shortcuts. React and TypeScript, no UI framework.
 
-## Available Scripts
+```
+npm install
+npm start          # http://localhost:3000
+npm test
+npm run build      # output in build/, ready for Cloudflare Pages
+```
 
-In the project directory, you can run:
+## Where things are
 
-### `npm start`
+| Path | What |
+| --- | --- |
+| `src/data/recipes.json` | Every recipe. This is the only place to edit them. |
+| `src/data/photos.json` | Photo files with author and license. Files live in `public/photos`. |
+| `src/art/` | The drawings. `Bowl.tsx` draws each bowl from its recipe's `toppings` and `tone`. |
+| `src/pages/CookPage.tsx` | Step-by-step cook mode with timers. |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Editing recipes
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Ingredients are written as `amount|name|note`, for example `"700 g|pork neck bones|cut up"`. Units: `g`, `ml`, `tbsp`, `tsp`, or a count like `slices`. Leave the amount empty for "to taste". The site scales and converts them. Do not put batch totals in step text, because steps do not scale. Per-bowl amounts are fine.
 
-### `npm test`
+Step timers are in minutes. Recipe ids must match their position in the list.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+After editing, rebuild the search data:
 
-### `npm run build`
+```
+cd ../backend
+python build_recipes.py && python embedding.py
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Mood search
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+"Find by mood" calls the Flask server in `../backend`, hosted on Hugging Face Spaces. Everything else works without it. Set `REACT_APP_API_URL` to use a different server.

@@ -1,0 +1,3862 @@
+{
+  "recipes": [
+    {
+      "id": 0,
+      "name": "Shoyu Ramen",
+      "jp": "醤油ラーメン",
+      "region": "All over Japan",
+      "description": "Clear brown broth seasoned with soy sauce. Balanced, savory and the bowl most people picture first.",
+      "broth": "shoyu",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "egg",
+        "nori",
+        "menma",
+        "scallion"
+      ],
+      "tone": "clear",
+      "tip": "Always season in the bowl, never in the pot. Then each person can have it lighter or stronger.",
+      "full": {
+        "serves": 4,
+        "active": 60,
+        "total": 300,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced",
+              "10 g|kombu"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "120 ml|soy sauce",
+              "30 ml|sake",
+              "30 ml|mirin",
+              "1 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|medium-thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "4 tbsp|chicken oil|see Basics",
+              "8 slices|chashu pork|see Basics",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "|menma",
+              "4 sheets|nori",
+              "3|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic, ginger and kombu. Keep at the same lazy bubble, and pull the kombu out after 20 minutes.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "While the broth cooks, simmer the sake and mirin to burn off the alcohol. Add the soy sauce and sugar, heat until it steams, then take it off before it boils.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles in plenty of unsalted water, 30 seconds less than the package says. Drain and shake dry.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 45 ml of tare and 1 tbsp of chicken oil. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, egg, menma, nori and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 ml|unsalted chicken stock",
+              "5 g|kombu",
+              "5 g|bonito flakes"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "60 ml|soy sauce",
+              "15 ml|sake",
+              "15 ml|mirin"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|ramen noodles|about 130 g fresh or 90 g dried each",
+              "1 tbsp|lard or sesame oil",
+              "2|soft-boiled eggs",
+              "2|scallions|thinly sliced",
+              "2 sheets|nori"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Heat the stock with the kombu on low until small bubbles show. Remove the kombu.",
+            "timer": 10
+          },
+          {
+            "text": "Take it off the heat, add the bonito flakes, steep, then strain.",
+            "timer": 3
+          },
+          {
+            "text": "Boil the sake and mirin for a minute, add the soy sauce and turn off the heat.",
+            "timer": 1
+          },
+          {
+            "text": "Boil the noodles and drain well.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 45 ml of tare and half a tablespoon of fat. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with egg, scallions and nori."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/shoyu-ramen",
+        "https://japan.recipetineats.com/home-made-ramen-soup-recipe/"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Shio Ramen",
+      "jp": "塩ラーメン",
+      "region": "All over Japan",
+      "description": "Clear, light broth seasoned with salt, kombu and dried scallop. Delicate, with nowhere to hide.",
+      "broth": "shio",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "egg",
+        "menma",
+        "scallion",
+        "naruto",
+        "wakame"
+      ],
+      "tone": "clear",
+      "tip": "Shio shows every flaw, so use good salt and never boil the broth.",
+      "full": {
+        "serves": 4,
+        "active": 40,
+        "total": 90,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "2000 ml|water",
+              "10 g|kombu",
+              "15 g|dried scallops",
+              "200 g|ground chicken",
+              "50 g|leek or scallion greens",
+              "20 g|ginger|sliced",
+              "2|garlic cloves|crushed",
+              "15 g|bonito flakes"
+            ]
+          },
+          {
+            "name": "Salt tare",
+            "items": [
+              "60 ml|sake",
+              "30 ml|mirin",
+              "1 tbsp|fine sea salt",
+              "2 tsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Scallion oil",
+            "items": [
+              "3 tbsp|lard or chicken fat",
+              "3 tbsp|leek whites|finely chopped",
+              "2|garlic cloves|finely chopped"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|thin straight ramen noodles|about 130 g fresh or 90 g dried each",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "|menma",
+              "8 slices|narutomaki or kamaboko",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Soak the kombu and scallops in the water.",
+            "timer": 30
+          },
+          {
+            "text": "Stir in the ground chicken while the water is still cold, then heat slowly. Just before it boils, pull out the kombu."
+          },
+          {
+            "text": "Add the leek greens, ginger and garlic. Simmer very gently, skim, and do not stir. The chicken forms a raft that keeps the broth clear.",
+            "timer": 30
+          },
+          {
+            "text": "Turn off the heat, add the bonito flakes, steep, then strain gently.",
+            "timer": 3
+          },
+          {
+            "text": "Warm the lard, leek and garlic on low until pale gold. Take it off early, because it keeps cooking.",
+            "timer": 6
+          },
+          {
+            "text": "Boil the sake and mirin, then stir in the salt and light soy sauce until dissolved.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain well.",
+            "timer": 2
+          },
+          {
+            "text": "Divide the tare between the bowls, holding a little back. Add 330 ml of hot broth to each and taste. Add the rest of the tare if it needs it. Add noodles, a spoon of scallion oil and the toppings."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 15,
+        "total": 20,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 ml|unsalted chicken stock",
+              "5 g|kombu",
+              "5 g|bonito flakes"
+            ]
+          },
+          {
+            "name": "Salt tare",
+            "items": [
+              "2 tbsp|sake",
+              "1 tbsp|mirin",
+              "1.5 tsp|fine sea salt",
+              "1 tsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "1 tbsp|chicken fat or butter",
+              "2|soft-boiled eggs",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Heat the stock with the kombu on low until small bubbles show. Remove the kombu.",
+            "timer": 10
+          },
+          {
+            "text": "Off the heat, steep the bonito flakes, then strain.",
+            "timer": 3
+          },
+          {
+            "text": "Boil the sake and mirin, then dissolve the salt and soy sauce in it.",
+            "timer": 1
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Divide the tare between the bowls, pour in the broth, then add noodles, fat, egg and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/chicken-shio-ramen",
+        "https://japan.recipetineats.com/?p=5236"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Miso Ramen",
+      "jp": "味噌ラーメン",
+      "region": "Home style",
+      "description": "Hearty miso broth with ground pork, garlic and ginger. The best first ramen to make at home.",
+      "broth": "miso",
+      "spice": 1,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "mince",
+        "corn",
+        "egg",
+        "scallion",
+        "menma"
+      ],
+      "tone": "cloudy",
+      "tip": "Miso brands vary a lot in salt. Start with three quarters of it, taste, then add the rest.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Miso base",
+            "items": [
+              "1 tbsp|sesame oil",
+              "60 g|shallot or onion|minced",
+              "3|garlic cloves|minced",
+              "1 tsp|ginger|grated",
+              "150 g|ground pork",
+              "1 tsp|doubanjiang|chili bean paste",
+              "60 g|miso|red and white mixed is best",
+              "2 tsp|soy sauce",
+              "1 tsp|sugar",
+              "1 tbsp|ground sesame seeds"
+            ]
+          },
+          {
+            "name": "Broth",
+            "items": [
+              "750 ml|unsalted chicken stock"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thick wavy noodles|about 130 g fresh or 90 g dried each",
+              "80 g|corn",
+              "60 g|spinach",
+              "2|soft-boiled eggs",
+              "|menma",
+              "2|scallions|thinly sliced",
+              "|chili oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the shallot, garlic and ginger in the sesame oil over medium heat until soft.",
+            "timer": 2
+          },
+          {
+            "text": "Turn up the heat, add the pork and fry until browned and cooked through.",
+            "timer": 5
+          },
+          {
+            "text": "Add the doubanjiang and stir until the oil turns red.",
+            "timer": 0.5
+          },
+          {
+            "text": "Add the miso, soy sauce, sugar and sesame. Fry until it smells toasty.",
+            "timer": 1
+          },
+          {
+            "text": "Pour in the stock a little at a time, scraping the pan. Simmer gently. Do not boil hard, or the miso loses its aroma.",
+            "timer": 5
+          },
+          {
+            "text": "Boil the noodles. Drop the spinach in for the last 30 seconds. Drain well.",
+            "timer": 3
+          },
+          {
+            "text": "Put the noodles in the bowls, pour over the soup and top with corn, spinach, egg, menma, scallions and chili oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://japan.recipetineats.com/home-made-miso-ramen/",
+        "https://sudachirecipes.com/pork-miso-ramen"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Tonkotsu Ramen",
+      "jp": "豚骨ラーメン",
+      "region": "Kyushu",
+      "description": "Pork bones boiled hard for hours until the broth turns white, thick and creamy. Finished with black garlic oil.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "hard",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "egg",
+        "mushroom",
+        "scallion",
+        "seeds"
+      ],
+      "tone": "creamy",
+      "tip": "With a pressure cooker, clean the bones the same way, cook 2 to 3 hours at high pressure, then boil hard with the lid off for 30 minutes. Never fill it more than two thirds.",
+      "full": {
+        "serves": 4,
+        "active": 90,
+        "total": 780,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1000 g|pork trotters|split by the butcher",
+              "1000 g|pork leg or neck bones|cut into pieces",
+              "4000 ml|water|plus more for topping up",
+              "1|onion|halved",
+              "1|garlic head|halved across",
+              "30 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "100 ml|soy sauce",
+              "30 ml|sake",
+              "30 ml|mirin",
+              "1 tsp|salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|thin straight ramen noodles|low hydration, about 120 g fresh each",
+              "4 tsp|black garlic oil|see Basics",
+              "8 slices|chashu pork|see Basics",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "20 g|dried wood ear mushrooms|soaked and shredded",
+              "3|scallions|thinly sliced",
+              "|toasted sesame seeds"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the trotters and bones with cold water and bring to a hard boil. Boil until the foam stops rising.",
+            "timer": 15
+          },
+          {
+            "text": "Drain. Scrub off all the dark bits under running water, including between the toes, and wash the pot. Dirty bones make grey broth."
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Boil hard with the lid slightly open. The rolling boil is what turns it white. Stir the bottom now and then, and top up with boiling water so the bones stay covered.",
+            "timer": 600
+          },
+          {
+            "text": "Add the onion, garlic and ginger. Keep boiling, and stop topping up so the broth gets thick.",
+            "timer": 120
+          },
+          {
+            "text": "Strain through a fine sieve, pressing on the solids. You need about 320 ml of broth per bowl. Thin with hot water or boil down to get there, then whisk hard or use a stick blender until creamy."
+          },
+          {
+            "text": "Simmer the sake and mirin, add the soy sauce and salt, and heat until dissolved.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles hard. Thin fresh noodles need only a minute or so. Drain fast.",
+            "timer": 1
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, egg, wood ear, scallions, sesame and a teaspoon of black garlic oil."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "500 ml|unsalted pork or chicken stock",
+              "200 ml|unsweetened soy milk",
+              "2 tbsp|lard",
+              "1 tbsp|tahini",
+              "2|garlic cloves|grated",
+              "2 tsp|powdered gelatin"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "2.5 tbsp|soy sauce",
+              "1 tbsp|mirin",
+              "0.5 tsp|salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "2|soft-boiled eggs",
+              "|cooked pork or bacon",
+              "2|scallions|thinly sliced",
+              "|toasted sesame seeds"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Sprinkle the gelatin over the cold stock and leave it for a few minutes."
+          },
+          {
+            "text": "Fry the garlic gently in the lard until pale gold.",
+            "timer": 1
+          },
+          {
+            "text": "Add the stock and tahini and simmer.",
+            "timer": 5
+          },
+          {
+            "text": "Turn the heat to low and add the soy milk. Heat until steaming, but do not let it boil or it will split.",
+            "timer": 2
+          },
+          {
+            "text": "Blend with a stick blender until pale and foamy."
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 1.5
+          },
+          {
+            "text": "Divide the soy sauce, mirin and salt between the bowls. Pour in the broth, then add noodles and toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://norecipes.com/tonkotsu-ramen-recipe/",
+        "https://doobydobap.com/recipe/tonkotsu-ramen"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Tori Paitan Ramen",
+      "jp": "鶏白湯ラーメン",
+      "region": "Kyoto and Osaka",
+      "description": "Chicken bones boiled until white and silky. As creamy as tonkotsu, but lighter.",
+      "broth": "chicken",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "egg",
+        "greens",
+        "scallion",
+        "lemon"
+      ],
+      "tone": "creamy",
+      "tip": "In a pressure cooker the bones need only 40 to 60 minutes. Boil hard with the lid off for 15 minutes afterwards to turn it white.",
+      "full": {
+        "serves": 4,
+        "active": 45,
+        "total": 330,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1000 g|chicken carcasses|chopped",
+              "500 g|chicken feet or wings",
+              "3000 ml|water|plus more for topping up",
+              "1|onion|quartered",
+              "1|garlic head|halved across",
+              "30 g|ginger|bruised",
+              "2|scallions|white parts"
+            ]
+          },
+          {
+            "name": "Salt tare",
+            "items": [
+              "60 ml|sake",
+              "30 ml|mirin",
+              "1 tbsp|fine sea salt",
+              "1 tbsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|medium-thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "400 g|chicken breast or thigh|poached and sliced",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "2|bok choy|blanched",
+              "2|scallions|thinly sliced",
+              "|lemon or yuzu peel"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the chicken with cold water, bring to a boil, then drain and rinse off the foam and blood.",
+            "timer": 5
+          },
+          {
+            "text": "Return to the pot with the measured water. Boil hard with the lid ajar, topping up so the bones stay covered. Mash the bones with a spoon every hour.",
+            "timer": 240
+          },
+          {
+            "text": "Add the onion, garlic, ginger and scallions. Keep boiling without topping up.",
+            "timer": 45
+          },
+          {
+            "text": "Strain, pressing hard. You need 330 ml per bowl. Blend with a stick blender until silky."
+          },
+          {
+            "text": "Boil the sake and mirin, then dissolve the salt and light soy sauce in it.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Divide the tare between the bowls, holding a little back. Pour in the boiling broth and taste. Add noodles, chicken, egg, bok choy, scallions and a strip of citrus peel."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "600 ml|unsalted chicken stock",
+              "250 g|chicken wings",
+              "2 tsp|powdered gelatin",
+              "150 ml|unsweetened soy milk",
+              "1|garlic clove"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "2 tbsp|sake",
+              "1.5 tsp|fine sea salt",
+              "1 tsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|ramen noodles|about 130 g fresh or 90 g dried each",
+              "2|soft-boiled eggs",
+              "1|bok choy|blanched",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Sprinkle the gelatin over the cold stock and leave it for a few minutes."
+          },
+          {
+            "text": "Boil the stock, wings and garlic hard with the lid ajar until the chicken is cooked through.",
+            "timer": 18
+          },
+          {
+            "text": "Lift out the wings, pull off the meat for topping, and put the skin back in the pot."
+          },
+          {
+            "text": "Turn to low, add the soy milk and heat until steaming. Blend until smooth.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Stir the tare in the bowls until the salt dissolves in a splash of broth. Add the rest of the broth, noodles, chicken, egg and greens."
+          }
+        ]
+      },
+      "sources": [
+        "https://japan.recipetineats.com/?p=8696",
+        "https://norecipes.com/chicken-ramen-recipe/"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Tsukemen",
+      "jp": "つけ麺",
+      "region": "Tokyo",
+      "description": "Thick cold noodles on one plate, a small bowl of very strong pork and fish broth on the side. Dip, then slurp.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "hard",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "egg",
+        "nori",
+        "menma",
+        "naruto"
+      ],
+      "tone": "dip",
+      "tip": "When the noodles are gone, thin the leftover dip with hot broth and drink it. Shops call this soup-wari.",
+      "full": {
+        "serves": 2,
+        "active": 60,
+        "total": 255,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "2|pork trotters|split",
+              "500 g|pork belly|in one piece",
+              "2500 ml|water",
+              "4|garlic cloves|smashed",
+              "20 g|ginger|smashed",
+              "30 g|dried anchovies (niboshi)",
+              "5 g|bonito powder|or finely ground bonito flakes"
+            ]
+          },
+          {
+            "name": "Dipping tare",
+            "items": [
+              "75 ml|soy sauce",
+              "2 tbsp|mirin",
+              "1 tbsp|sugar",
+              "1 tbsp|rice vinegar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "400 g|thick fresh ramen noodles|tsukemen noodles if you can get them",
+              "2|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "|menma",
+              "2 sheets|nori",
+              "2|scallions|thinly sliced",
+              "1 tsp|bonito powder|to finish"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the trotters with cold water, boil hard, then drain and scrub.",
+            "timer": 10
+          },
+          {
+            "text": "Put the trotters, pork belly, garlic, ginger and measured water in a clean pot. Boil steadily with the lid ajar until the belly is tender.",
+            "timer": 100
+          },
+          {
+            "text": "Lift out the belly. While it is hot, sit it in the soy sauce, mirin and sugar, turning now and then. Keep the trotters boiling hard.",
+            "timer": 60
+          },
+          {
+            "text": "Add the anchovies and bonito powder to the pot and simmer.",
+            "timer": 15
+          },
+          {
+            "text": "Strain and press. Boil the broth down until you have about 180 ml per person. It should coat a spoon."
+          },
+          {
+            "text": "Slice the pork. Stir the soy marinade and vinegar into the broth a spoon at a time until it tastes too salty to drink. It should, because it only coats the noodles."
+          },
+          {
+            "text": "Boil the thick noodles until chewy with no hard core. Check the package, since thick ones take a while.",
+            "timer": 8
+          },
+          {
+            "text": "Rinse under cold water, rubbing off the starch, then chill in ice water for a few seconds and drain very well."
+          },
+          {
+            "text": "Serve the broth as hot as possible with bonito powder on top, and the noodles with pork, egg, menma and nori on the side."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "200 g|ground pork",
+              "40 g|onion|grated",
+              "2|garlic cloves|grated",
+              "10 g|ginger|grated",
+              "1 tbsp|oil",
+              "600 ml|unsalted chicken stock",
+              "2 tsp|powdered gelatin",
+              "5 g|bonito flakes|ground to powder",
+              "3 tbsp|soy sauce",
+              "1 tbsp|miso",
+              "2 tsp|sugar",
+              "2 tsp|rice vinegar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "400 g|thick fresh ramen noodles",
+              "2|soft-boiled eggs",
+              "2|scallions|thinly sliced",
+              "2 sheets|nori"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the pork, onion, garlic and ginger in the oil until dry and deeply browned.",
+            "timer": 8
+          },
+          {
+            "text": "Add the stock and sprinkle in the gelatin. Scrape up everything stuck to the pan."
+          },
+          {
+            "text": "Simmer hard until reduced by about a third.",
+            "timer": 10
+          },
+          {
+            "text": "Stir in the bonito powder, soy sauce, miso, sugar and vinegar. It should taste very strong."
+          },
+          {
+            "text": "Boil the noodles until chewy.",
+            "timer": 8
+          },
+          {
+            "text": "Rinse in cold water until cool, and drain well. Serve with the hot broth on the side."
+          }
+        ]
+      },
+      "sources": [
+        "https://japan.recipetineats.com/?p=16645",
+        "https://norecipes.com/tsukemen-dipping-ramen/"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Kaisen Ramen",
+      "jp": "海鮮ラーメン",
+      "region": "Hokkaido",
+      "description": "Seafood ramen with clams, shrimp and seared scallops in a clear salty broth, with butter melting on top.",
+      "broth": "shio",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "shrimp",
+        "clam",
+        "scallop",
+        "butter",
+        "scallion"
+      ],
+      "tone": "clear",
+      "tip": "Purge clams in cold salted water in the dark for an hour so they spit out their sand.",
+      "full": {
+        "serves": 2,
+        "active": 35,
+        "total": 50,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "800 ml|water",
+              "8 g|kombu",
+              "300 g|clams|purged in salted water",
+              "60 ml|sake",
+              "6|shrimp|shells on",
+              "1 tbsp|oil",
+              "10 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Salt tare",
+            "items": [
+              "1 tbsp|mirin",
+              "1 tsp|fine sea salt|clams are salty, so taste first",
+              "2 tsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thin or medium ramen noodles|about 130 g fresh or 90 g dried each",
+              "4|scallops",
+              "2 tbsp|butter",
+              "40 g|corn",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Soak the kombu in the water.",
+            "timer": 20
+          },
+          {
+            "text": "Peel the shrimp and keep the shells and heads."
+          },
+          {
+            "text": "Fry the shells and ginger in the oil until red and fragrant.",
+            "timer": 3
+          },
+          {
+            "text": "Add the kombu water and the kombu. Heat slowly and take out the kombu just before it boils. Simmer the shells.",
+            "timer": 10
+          },
+          {
+            "text": "Strain the broth into a clean pot and bring it to a boil with the sake."
+          },
+          {
+            "text": "Add the clams, cover and cook until they open. Lift them out. Throw away any that stay shut.",
+            "timer": 4
+          },
+          {
+            "text": "Poach the shrimp in the broth until pink and firm, then lift them out.",
+            "timer": 2
+          },
+          {
+            "text": "Pat the scallops dry. Sear in half the butter in a very hot pan, about 90 seconds a side.",
+            "timer": 3
+          },
+          {
+            "text": "Season the broth with the mirin, light soy sauce and salt, tasting as you go."
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Put noodles in the bowls, pour over the broth, and top with the seafood, corn, scallions and the rest of the butter."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 15,
+        "total": 20,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 ml|dashi or unsalted chicken stock",
+              "250 g|frozen seafood mix|thawed and patted dry",
+              "1 tbsp|oil",
+              "1 tsp|ginger|grated",
+              "2 tbsp|sake",
+              "1 tbsp|light soy sauce",
+              "1 tsp|fine sea salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|ramen noodles|about 130 g fresh or 90 g dried each",
+              "1 tbsp|butter",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the ginger and seafood in the oil over high heat until just cooked. Take the seafood out.",
+            "timer": 3
+          },
+          {
+            "text": "Add the sake, then the dashi, soy sauce and salt. Simmer.",
+            "timer": 4
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Fill the bowls with noodles and broth, then add the seafood, butter and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/chicken-shio-ramen"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Tokyo-style Ramen",
+      "jp": "東京ラーメン",
+      "region": "Tokyo",
+      "description": "Old-school Tokyo bowl. Chicken broth meets dried sardine dashi, with curly noodles and a swirl of fish cake.",
+      "broth": "shoyu",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "naruto",
+        "nori",
+        "menma",
+        "scallion"
+      ],
+      "tone": "clear",
+      "tip": "Pinch off the heads and dark guts of the niboshi. Left on, they make the broth bitter.",
+      "full": {
+        "serves": 2,
+        "active": 35,
+        "total": 105,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1000 ml|water",
+              "10 g|dried anchovies (niboshi)|heads and guts removed",
+              "5 g|kombu",
+              "4|chicken wings|cut along the bone",
+              "2|garlic cloves|smashed",
+              "20 g|ginger|sliced",
+              "1|leek|green top only",
+              "5 g|bonito flakes"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "60 ml|soy sauce",
+              "1 tbsp|sake",
+              "1 tbsp|mirin",
+              "0.5 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Chicken oil",
+            "items": [
+              "50 g|chicken skin",
+              "1 tsp|oil"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|curly medium-thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "4 slices|chashu pork|see Basics",
+              "4 slices|narutomaki",
+              "|menma",
+              "2 sheets|nori",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Warm the niboshi and kombu in the water, keeping it around 60 °C / 140 °F. It should steam but not bubble.",
+            "timer": 30
+          },
+          {
+            "text": "Take out the kombu and fish."
+          },
+          {
+            "text": "Brown the chicken wings in a dry pan for color.",
+            "timer": 6
+          },
+          {
+            "text": "Add the wings, garlic, ginger and leek to the dashi. Hold just under a simmer and skim.",
+            "timer": 40
+          },
+          {
+            "text": "Fry the chicken skin in the oil on low until the fat runs out and the skin is crisp. Keep the fat.",
+            "timer": 12
+          },
+          {
+            "text": "Simmer the sake, mirin and sugar for a minute. Add the soy sauce and warm it through.",
+            "timer": 2
+          },
+          {
+            "text": "Turn off the broth, steep the bonito flakes, then strain.",
+            "timer": 3
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and a teaspoon or two of chicken oil. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, narutomaki, menma, nori and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 12,
+        "total": 15,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "450 ml|unsalted chicken stock",
+              "250 ml|dashi"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "60 ml|soy sauce",
+              "1 tbsp|mirin",
+              "1 tbsp|sake",
+              "0.5 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|curly ramen noodles|about 130 g fresh or 90 g dried each",
+              "2 tsp|chicken fat or lard",
+              "4 slices|chashu pork|see Basics",
+              "2 sheets|nori",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Simmer the mirin, sake and sugar for a minute, then add the soy sauce.",
+            "timer": 1
+          },
+          {
+            "text": "Bring the stock and dashi to a simmer.",
+            "timer": 4
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and a teaspoon of fat. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, nori and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/shoyu-ramen"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Sapporo Miso Ramen",
+      "jp": "札幌味噌ラーメン",
+      "region": "Sapporo, Hokkaido",
+      "description": "Miso fried in a smoking wok with pork, garlic and bean sprouts, then hit with broth. Corn and butter on top.",
+      "broth": "miso",
+      "spice": 1,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "corn",
+        "butter",
+        "sprouts",
+        "chashu",
+        "scallion"
+      ],
+      "tone": "cloudy",
+      "tip": "The wok step is what makes it Sapporo style. If your stove is weak, cook one bowl at a time.",
+      "full": {
+        "serves": 4,
+        "active": 60,
+        "total": 315,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Miso tare",
+            "items": [
+              "140 g|red miso",
+              "40 g|white miso",
+              "2 tbsp|sake",
+              "2 tbsp|mirin",
+              "1 tbsp|soy sauce",
+              "2 tsp|sugar",
+              "4|garlic cloves|grated",
+              "1 tbsp|ginger|grated",
+              "1 tbsp|ground sesame seeds"
+            ]
+          },
+          {
+            "name": "Wok",
+            "items": [
+              "4 tbsp|lard",
+              "250 g|ground pork",
+              "400 g|bean sprouts",
+              "1|onion|sliced"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|thick curly yellow noodles|about 130 g fresh or 90 g dried each",
+              "160 g|corn",
+              "4 tbsp|butter",
+              "8 slices|chashu pork|see Basics",
+              "3|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic and ginger. Keep at the same lazy bubble.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "Mix everything for the miso tare into a paste. It gets better if it rests overnight in the fridge."
+          },
+          {
+            "text": "Work in batches of one or two bowls. Get a wok smoking hot, add lard, and fry the pork until browned and cooked through.",
+            "timer": 3
+          },
+          {
+            "text": "Add the onion and bean sprouts and toss over high heat. Keep them crunchy.",
+            "timer": 1
+          },
+          {
+            "text": "Push to the side, add the miso tare and let it sizzle until it catches slightly.",
+            "timer": 0.5
+          },
+          {
+            "text": "Pour in the broth, 330 ml per bowl, and bring just to a boil."
+          },
+          {
+            "text": "Meanwhile, boil the noodles and drain.",
+            "timer": 3
+          },
+          {
+            "text": "Noodles in the bowls, then soup and vegetables. Top with corn, chashu, scallions and a big piece of butter."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 15,
+        "total": 20,
+        "groups": [
+          {
+            "name": "Wok",
+            "items": [
+              "1 tbsp|lard or butter",
+              "120 g|ground pork",
+              "3|garlic cloves|grated",
+              "1 tsp|ginger|grated",
+              "200 g|bean sprouts"
+            ]
+          },
+          {
+            "name": "Soup",
+            "items": [
+              "75 g|miso|mostly red",
+              "1 tbsp|sake",
+              "1 tsp|sugar",
+              "1 tbsp|tahini or ground sesame",
+              "700 ml|unsalted chicken stock"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thick wavy noodles|about 130 g fresh or 90 g dried each",
+              "80 g|corn",
+              "2 tbsp|butter",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the pork in the lard over high heat until browned and cooked through.",
+            "timer": 4
+          },
+          {
+            "text": "Add the garlic, ginger and bean sprouts and toss.",
+            "timer": 1
+          },
+          {
+            "text": "Add the miso, sake, sugar and tahini and let it sizzle.",
+            "timer": 0.5
+          },
+          {
+            "text": "Add the stock and bring just to a boil."
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 3
+          },
+          {
+            "text": "Combine in bowls and top with corn, butter and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/pork-miso-ramen",
+        "https://norecipes.com/hokkaido-style-miso-ramen/",
+        "https://japan.recipetineats.com/home-made-miso-ramen/"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Asahikawa Shoyu Ramen",
+      "jp": "旭川ラーメン",
+      "region": "Asahikawa, Hokkaido",
+      "description": "Pork and dried fish broth with soy sauce, sealed under a layer of browned lard that keeps it hot in the coldest city in Japan.",
+      "broth": "shoyu",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "menma",
+        "scallion",
+        "nori"
+      ],
+      "tone": "dark",
+      "tip": "Warm the bowls with boiling water first. The whole point of this ramen is that it stays hot.",
+      "full": {
+        "serves": 4,
+        "active": 60,
+        "total": 315,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced",
+              "40 g|dried anchovies (niboshi)",
+              "10 g|kombu"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "130 ml|soy sauce",
+              "30 ml|sake",
+              "30 ml|mirin"
+            ]
+          },
+          {
+            "name": "Burnt lard",
+            "items": [
+              "80 g|lard",
+              "1|leek or scallion|chopped",
+              "2|garlic cloves|sliced"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|wavy low-hydration noodles|about 130 g fresh or 90 g dried each",
+              "8 slices|chashu pork|see Basics",
+              "|menma",
+              "3|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic, ginger, niboshi and kombu. Keep at a lazy bubble. Pull the kombu out after 20 minutes and the fish after 40.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "Melt the lard on low with the leek and garlic. Cook slowly until they are dark brown, not black. Strain.",
+            "timer": 20
+          },
+          {
+            "text": "Boil the sake and mirin for a minute, then add the soy sauce and warm through.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles a little firm. They soak up broth fast.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and 1 tablespoon of the browned lard. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, menma and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "450 ml|unsalted pork stock",
+              "250 ml|unsalted chicken stock",
+              "15 g|dried anchovies (niboshi)"
+            ]
+          },
+          {
+            "name": "Burnt lard",
+            "items": [
+              "2 tbsp|lard or bacon fat",
+              "2|scallions|chopped"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "60 ml|soy sauce",
+              "1 tbsp|mirin",
+              "2 portions|wavy ramen noodles|about 130 g fresh or 90 g dried each",
+              "4 slices|chashu pork|see Basics",
+              "|menma",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Simmer the stocks with the niboshi, then strain.",
+            "timer": 15
+          },
+          {
+            "text": "While that cooks, fry the scallions in the lard on low until dark brown. Strain.",
+            "timer": 10
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and 1 tablespoon of the browned lard. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, menma and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://dinnerbydennis.com/?p=1465"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Hakodate Shio Ramen",
+      "jp": "函館塩ラーメン",
+      "region": "Hakodate, Hokkaido",
+      "description": "Clear golden pork, chicken and kelp broth seasoned only with salt. From the port city known as the home of shio ramen.",
+      "broth": "shio",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "menma",
+        "greens",
+        "scallion",
+        "naruto"
+      ],
+      "tone": "clear",
+      "tip": "You should be able to see the bottom of the bowl. If the broth clouds, it boiled.",
+      "full": {
+        "serves": 4,
+        "active": 50,
+        "total": 310,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced",
+              "20 g|kombu|ma-kombu if you can find it",
+              "10 g|dried scallops"
+            ]
+          },
+          {
+            "name": "Salt tare",
+            "items": [
+              "80 ml|sake",
+              "30 ml|mirin",
+              "1 tbsp|fine sea salt",
+              "1 tsp|light soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|thin straight ramen noodles|about 130 g fresh or 90 g dried each",
+              "4 tsp|chicken oil|see Basics",
+              "8 slices|chashu pork|see Basics",
+              "|menma",
+              "120 g|spinach|blanched and squeezed",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic, ginger, kombu and dried scallops. Keep at the same lazy bubble, and pull the kombu out after 20 minutes.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "Boil the sake and mirin, then stir in the salt and light soy sauce until dissolved.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Divide the tare between the bowls, holding a little back. Add a teaspoon of chicken oil and 330 ml of broth to each. Taste, and add the rest of the tare if needed. Add noodles, chashu, menma, spinach and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 15,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "400 ml|unsalted chicken stock",
+              "300 ml|unsalted pork stock|or more chicken stock",
+              "10 g|kombu"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "2 tbsp|sake",
+              "1 tbsp|mirin",
+              "1.5 tsp|fine sea salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "4 slices|chashu pork|see Basics",
+              "|menma",
+              "60 g|spinach|blanched",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Heat the stocks and kombu slowly on low. Remove the kombu before it boils.",
+            "timer": 15
+          },
+          {
+            "text": "Boil the sake and mirin, then dissolve the salt in it.",
+            "timer": 1
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Divide the tare between the bowls, then add broth, noodles and toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://sudachirecipes.com/chicken-shio-ramen",
+        "https://japan.recipetineats.com/?p=5236"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Kitakata Ramen",
+      "jp": "喜多方ラーメン",
+      "region": "Kitakata, Fukushima",
+      "description": "Light pork and sardine soy broth with thick, flat, curly noodles. People there eat it for breakfast.",
+      "broth": "shoyu",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "naruto",
+        "menma",
+        "scallion"
+      ],
+      "tone": "clear",
+      "tip": "No flat noodles? Roll fresh ramen noodles lightly with a rolling pin, then scrunch them.",
+      "full": {
+        "serves": 4,
+        "active": 50,
+        "total": 315,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced",
+              "35 g|dried anchovies (niboshi)",
+              "2|dried shiitake"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "70 ml|light soy sauce",
+              "50 ml|soy sauce",
+              "20 ml|mirin",
+              "2 tsp|rice vinegar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "560 g|thick flat curly noodles|high hydration, squeezed by hand to curl them",
+              "12 slices|chashu pork|see Basics",
+              "8 slices|narutomaki",
+              "|menma",
+              "3|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic, ginger, niboshi and shiitake. Keep at the same lazy bubble.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "Warm the mirin until it boils, add both soy sauces and the vinegar, then turn off the heat.",
+            "timer": 1
+          },
+          {
+            "text": "Squeeze and scrunch the noodles in your hands, then boil until springy.",
+            "timer": 4
+          },
+          {
+            "text": "For each bowl, add 35 ml of tare and a small spoon of pork fat from the chashu. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with plenty of chashu, narutomaki, menma and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 ml|unsalted pork stock",
+              "15 g|dried anchovies (niboshi)"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "4 tbsp|soy sauce",
+              "1.5 tbsp|mirin"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "280 g|thick flat noodles|fresh udon works",
+              "6 slices|chashu pork|see Basics",
+              "4 slices|narutomaki",
+              "|menma",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Simmer the stock with the niboshi and mirin, then strain.",
+            "timer": 15
+          },
+          {
+            "text": "Boil the noodles. Udon may need longer, so follow the package.",
+            "timer": 5
+          },
+          {
+            "text": "Divide the soy sauce between the bowls. Add the broth, noodles and toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://ramenkaonashi.com/?p=1447",
+        "https://dinnerbydennis.com/?p=1452"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Hakata Ramen",
+      "jp": "博多ラーメン",
+      "region": "Hakata, Fukuoka",
+      "description": "Milky pork broth, very thin firm noodles, pickled ginger and sesame. A cousin of the older, richer Kurume ramen nearby.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "hard",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "ginger",
+        "seeds",
+        "mushroom",
+        "scallion"
+      ],
+      "tone": "creamy",
+      "tip": "Make extra noodles. In Hakata you order kaedama, a fresh ball of noodles dropped into the soup you have left.",
+      "full": {
+        "serves": 4,
+        "active": 90,
+        "total": 780,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1000 g|pork trotters|split by the butcher",
+              "1000 g|pork leg or neck bones|cut into pieces",
+              "4000 ml|water|plus more for topping up",
+              "1|onion|halved",
+              "1|garlic head|halved across",
+              "30 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Salt-soy tare",
+            "items": [
+              "60 ml|light soy sauce",
+              "60 ml|sake",
+              "30 ml|mirin",
+              "2 tsp|fine sea salt",
+              "5 g|kombu"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "440 g|very thin straight ramen noodles|low hydration",
+              "8 slices|chashu pork|see Basics",
+              "20 g|dried wood ear mushrooms|soaked and shredded",
+              "|red pickled ginger",
+              "2 tbsp|toasted sesame seeds",
+              "4|scallions|thinly sliced",
+              "|garlic|freshly crushed, to taste"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the trotters and bones with cold water and bring to a hard boil. Boil until the foam stops rising.",
+            "timer": 15
+          },
+          {
+            "text": "Drain. Scrub off all the dark bits under running water, including between the toes, and wash the pot. Dirty bones make grey broth."
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Boil hard with the lid slightly open. The rolling boil is what turns it white. Stir the bottom now and then, and top up with boiling water so the bones stay covered.",
+            "timer": 600
+          },
+          {
+            "text": "Add the onion, garlic and ginger. Keep boiling, and stop topping up so the broth gets thick.",
+            "timer": 120
+          },
+          {
+            "text": "Strain through a fine sieve, pressing on the solids. You need about 320 ml of broth per bowl. Thin with hot water or boil down to get there, then whisk hard or use a stick blender until creamy."
+          },
+          {
+            "text": "Simmer the sake, mirin and kombu, then remove the kombu and dissolve the salt and soy sauce in it.",
+            "timer": 3
+          },
+          {
+            "text": "Boil the noodles for 45 to 60 seconds for firm. They keep cooking in the bowl.",
+            "timer": 0.75
+          },
+          {
+            "text": "For each bowl, add 35 ml of tare. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, wood ear, scallions, sesame and pickled ginger."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "500 ml|unsalted pork stock",
+              "200 ml|unsweetened soy milk",
+              "2 tbsp|lard",
+              "2|garlic cloves|grated",
+              "2 tsp|powdered gelatin"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "2 tbsp|light soy sauce",
+              "1 tbsp|sake",
+              "0.5 tsp|fine sea salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "220 g|very thin ramen noodles",
+              "4 slices|chashu pork|see Basics",
+              "|red pickled ginger",
+              "1 tbsp|toasted sesame seeds",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Sprinkle the gelatin over the cold stock and leave it for a few minutes."
+          },
+          {
+            "text": "Soften the garlic in the lard without browning. Add the stock and boil hard.",
+            "timer": 6
+          },
+          {
+            "text": "Turn to low, add the soy milk and heat until steaming. Blend until foamy.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles for under a minute and drain.",
+            "timer": 0.75
+          },
+          {
+            "text": "Divide the tare between the bowls. Add broth, noodles and toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://norecipes.com/tonkotsu-ramen-recipe/",
+        "https://doobydobap.com/recipe/tonkotsu-ramen",
+        "https://www.crossroadfukuoka.jp/en/articles/noodles"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Kagoshima Ramen",
+      "jp": "鹿児島ラーメン",
+      "region": "Kagoshima, Kyushu",
+      "description": "The mild side of Kyushu. Pork bones cooked with chicken, dried sardines and vegetables, with soft noodles and scorched scallions.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "sprouts",
+        "mushroom",
+        "scallion",
+        "ginger"
+      ],
+      "tone": "cloudy",
+      "tip": "In Kagoshima you get pickled daikon while you wait. Put a small dish on the table.",
+      "full": {
+        "serves": 4,
+        "active": 60,
+        "total": 320,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork leg or neck bones",
+              "700 g|chicken carcasses",
+              "3000 ml|water",
+              "1|onion|halved",
+              "1|carrot|halved",
+              "150 g|cabbage|in one wedge",
+              "4|garlic cloves",
+              "30 g|dried anchovies (niboshi)",
+              "10 g|kombu",
+              "2|dried shiitake"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "100 ml|light soy sauce",
+              "30 ml|sake",
+              "30 ml|mirin",
+              "1 tsp|salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|soft, medium-thick straight noodles|about 130 g fresh or 90 g dried each",
+              "8 slices|chashu pork|see Basics",
+              "200 g|bean sprouts",
+              "8|fresh shiitake|sliced",
+              "1 tbsp|lard",
+              "4|scallions|cut long",
+              "|pickled daikon|on the side"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured water. Keep at a steady medium boil, lid off, so it turns a little cloudy but not milky.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, carrot, cabbage, garlic, niboshi, kombu and dried shiitake. Take the kombu out after 20 minutes. Simmer gently.",
+            "timer": 60
+          },
+          {
+            "text": "Strain. You need about 330 ml per bowl."
+          },
+          {
+            "text": "Heat the tare ingredients together until the salt dissolves.",
+            "timer": 2
+          },
+          {
+            "text": "Scorch the scallions in the lard in a hot pan until black in spots, then take them out.",
+            "timer": 2
+          },
+          {
+            "text": "Fry the fresh shiitake in the same pan with a splash of tare.",
+            "timer": 5
+          },
+          {
+            "text": "Boil the noodles until soft, adding the bean sprouts for the last 20 seconds. Drain.",
+            "timer": 3
+          },
+          {
+            "text": "For each bowl, add 35 ml of tare. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, bean sprouts, shiitake and scorched scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "350 ml|unsalted pork stock",
+              "350 ml|unsalted chicken stock",
+              "10 g|dried anchovies (niboshi)",
+              "1 tbsp|sake",
+              "1 tsp|mirin"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "3 tbsp|light soy sauce",
+              "2 portions|medium-thick noodles|about 130 g fresh or 90 g dried each",
+              "4 slices|chashu pork|see Basics",
+              "100 g|bean sprouts",
+              "4|fresh shiitake|sliced",
+              "3|scallions|cut long",
+              "1 tbsp|lard or oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Simmer the stocks, niboshi, sake and mirin, then strain.",
+            "timer": 20
+          },
+          {
+            "text": "Meanwhile, scorch the scallions in the lard and set aside. Fry the shiitake.",
+            "timer": 6
+          },
+          {
+            "text": "Boil the noodles with the bean sprouts in for the last 20 seconds.",
+            "timer": 3
+          },
+          {
+            "text": "Divide the soy sauce between the bowls, then add broth, noodles and toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://dinnerbydennis.com/?p=1549",
+        "https://en.wikipedia.org/wiki/Kagoshima_ramen"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Iekei Ramen",
+      "jp": "家系ラーメン",
+      "region": "Yokohama",
+      "description": "Pork and chicken bone broth with a hard hit of soy sauce, chicken oil on top, thick short noodles, spinach and big sheets of nori.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "hard",
+      "vegetarian": false,
+      "toppings": [
+        "nori",
+        "greens",
+        "chashu",
+        "scallion",
+        "egg"
+      ],
+      "tone": "dark",
+      "tip": "At an iekei shop you choose three things: noodle firmness, saltiness and how much oil. Dip the nori in the soup and wrap rice with it.",
+      "full": {
+        "serves": 4,
+        "active": 90,
+        "total": 600,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1200 g|pork leg or neck bones",
+              "500 g|pork trotters|split",
+              "700 g|chicken carcasses",
+              "4000 ml|water|plus more for topping up",
+              "1|leek|green part",
+              "1|garlic head|halved across",
+              "20 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Soy tare",
+            "items": [
+              "130 ml|dark soy sauce",
+              "30 ml|sake",
+              "2 tsp|rice vinegar",
+              "5 g|kombu"
+            ]
+          },
+          {
+            "name": "Chicken oil",
+            "items": [
+              "250 g|chicken skin and fat"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "560 g|thick straight ramen noodles",
+              "4 slices|chashu pork|see Basics",
+              "200 g|spinach",
+              "12 sheets|nori|small rectangles",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the pork bones with cold water and boil until the foam stops.",
+            "timer": 15
+          },
+          {
+            "text": "Drain, scrub the bones clean and wash the pot."
+          },
+          {
+            "text": "Boil the pork bones hard in the measured water with the lid ajar. Top up with boiling water when needed.",
+            "timer": 360
+          },
+          {
+            "text": "Add the chicken carcasses, leek, garlic and ginger. Keep at a strong boil and stir so nothing sticks.",
+            "timer": 150
+          },
+          {
+            "text": "Strain. You need about 320 ml per bowl, brown and thick but not as creamy as Hakata broth."
+          },
+          {
+            "text": "Render the chicken skin on low with a splash of water until you have clear golden oil. Strain.",
+            "timer": 30
+          },
+          {
+            "text": "Boil the sake and kombu for a minute. Add the soy sauce and vinegar, warm through and remove the kombu.",
+            "timer": 2
+          },
+          {
+            "text": "Blanch the spinach, cool it in cold water and squeeze it dry.",
+            "timer": 0.5
+          },
+          {
+            "text": "Boil the thick noodles until chewy.",
+            "timer": 4
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and 1 tablespoon of chicken oil. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with chashu, spinach, egg, scallions and nori standing up along the edge."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "450 ml|unsalted pork stock",
+              "250 ml|unsalted chicken stock",
+              "1 tbsp|lard",
+              "2 tsp|powdered gelatin",
+              "1|garlic clove|grated"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "70 ml|soy sauce",
+              "1 tbsp|sake",
+              "1 tsp|rice vinegar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "280 g|thick straight noodles",
+              "2 tbsp|chicken fat",
+              "100 g|spinach|blanched and squeezed",
+              "6 sheets|nori",
+              "2 slices|chashu pork|see Basics",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Sprinkle the gelatin over the cold stock and leave it for a few minutes."
+          },
+          {
+            "text": "Boil the stock hard with the lard and garlic, then blend.",
+            "timer": 8
+          },
+          {
+            "text": "Boil the sake for a minute, then add the soy sauce and vinegar.",
+            "timer": 1
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 4
+          },
+          {
+            "text": "For each bowl, add 40 ml of tare and 1 tablespoon of chicken fat. Pour in the boiling broth, add the noodles and lift them once to straighten. Top with spinach, chashu, scallions and nori."
+          }
+        ]
+      },
+      "sources": [
+        "https://dinnerbydennis.com/?p=1533",
+        "https://ramenbeast.substack.com/p/the-delicious-murky-history-of-iekei"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Muroran Curry Ramen",
+      "jp": "室蘭カレーラーメン",
+      "region": "Muroran, Hokkaido",
+      "description": "Thick Japanese curry soup on a pork bone base, with curly noodles, wakame and chashu. Save some rice for the end.",
+      "broth": "other",
+      "spice": 2,
+      "level": "medium",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "wakame",
+        "sprouts",
+        "scallion"
+      ],
+      "tone": "dark",
+      "tip": "Drop a scoop of rice into the leftover soup.",
+      "full": {
+        "serves": 4,
+        "active": 60,
+        "total": 320,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "700 g|pork neck bones",
+              "700 g|chicken carcasses or wings",
+              "3000 ml|cold water",
+              "1|onion|halved",
+              "4|garlic cloves",
+              "20 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Curry base",
+            "items": [
+              "3 tbsp|lard",
+              "2|onions|finely chopped",
+              "1|carrot|grated",
+              "0.5|apple|grated",
+              "4|garlic cloves|grated",
+              "1 tbsp|ginger|grated",
+              "4 tbsp|Japanese curry powder",
+              "4 tbsp|flour",
+              "4 tbsp|soy sauce",
+              "1 tbsp|Worcestershire or tonkatsu sauce",
+              "2 tsp|salt"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|medium-thick curly noodles|about 130 g fresh or 90 g dried each",
+              "8 slices|chashu pork|see Basics",
+              "10 g|dried wakame|soaked",
+              "200 g|bean sprouts|blanched",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the bones with cold water and bring to a hard boil. Boil until grey foam stops rising. Drain, then rinse every bone and scrub the pot. This is what keeps the broth clean.",
+            "timer": 10
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Bring just to a simmer, skim, then hold at a lazy bubble with the lid off. Do not let it boil or it will turn cloudy.",
+            "timer": 180
+          },
+          {
+            "text": "Add the onion, garlic and ginger. Keep at the same lazy bubble.",
+            "timer": 60
+          },
+          {
+            "text": "Strain through a fine sieve without pressing. You need about 330 ml of broth per bowl. Top up with hot water if you are short, or simmer to reduce if you have too much."
+          },
+          {
+            "text": "Fry the onions in the lard on medium-low until brown and sweet.",
+            "timer": 20
+          },
+          {
+            "text": "Add the garlic, ginger, carrot and apple and cook until dry.",
+            "timer": 5
+          },
+          {
+            "text": "Stir in the flour and curry powder and toast them.",
+            "timer": 2
+          },
+          {
+            "text": "Add the broth a ladle at a time, whisking so there are no lumps. Add the soy sauce, Worcestershire and salt. Simmer until it coats a spoon.",
+            "timer": 15
+          },
+          {
+            "text": "Boil the noodles and drain well. Extra water thins the curry.",
+            "timer": 3
+          },
+          {
+            "text": "Noodles in the bowls, curry soup over, then chashu, wakame, bean sprouts and scallions."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 15,
+        "total": 20,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "750 ml|unsalted pork or chicken stock",
+              "70 g|Japanese curry roux blocks|chopped",
+              "1|onion|sliced",
+              "1 tbsp|oil",
+              "1 tbsp|soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thick wavy noodles|about 130 g fresh or 90 g dried each",
+              "4 slices|chashu pork|see Basics",
+              "5 g|dried wakame|soaked",
+              "100 g|bean sprouts|blanched",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the onion in the oil until soft.",
+            "timer": 6
+          },
+          {
+            "text": "Add the stock and bring to a boil, then turn off the heat."
+          },
+          {
+            "text": "Stir in the roux until fully melted. Return to low heat and simmer until slightly thick. Season with soy sauce.",
+            "timer": 5
+          },
+          {
+            "text": "Boil the noodles and drain well.",
+            "timer": 3
+          },
+          {
+            "text": "Combine in bowls and add the toppings."
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muroran_curry_ramen",
+        "https://foodinjapan.org/hokkaido/muroran-curry-ramen"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Tantanmen",
+      "jp": "担々麺",
+      "region": "Japanese take on Sichuan dan dan",
+      "description": "Sesame and chili broth with spicy ground pork and bok choy. Rich, nutty and a little numbing.",
+      "broth": "other",
+      "spice": 2,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "mince",
+        "greens",
+        "scallion",
+        "chili",
+        "seeds"
+      ],
+      "tone": "red",
+      "tip": "Loosen the sesame paste with a little hot soup first. Add it all at once and it goes grainy.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Pork",
+            "items": [
+              "0.5 tbsp|oil",
+              "150 g|ground pork",
+              "2 tsp|doubanjiang|chili bean paste",
+              "1|garlic clove|grated",
+              "1 tsp|ginger|grated",
+              "1 tbsp|sake",
+              "1 tsp|soy sauce"
+            ]
+          },
+          {
+            "name": "Sesame tare",
+            "items": [
+              "4 tbsp|sesame paste|or tahini",
+              "1 tbsp|peanut butter|unsweetened",
+              "2 tbsp|soy sauce",
+              "2 tsp|rice vinegar",
+              "1 tsp|sugar",
+              "1 tbsp|chili oil|plus more on top"
+            ]
+          },
+          {
+            "name": "Soup",
+            "items": [
+              "450 ml|unsalted chicken stock",
+              "250 ml|unsweetened soy milk"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "1|bok choy|quartered",
+              "2|scallions|thinly sliced",
+              "|crushed peanuts or sesame",
+              "0.25 tsp|ground Sichuan pepper"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Whisk the sesame tare in a bowl until smooth, then divide it between the serving bowls."
+          },
+          {
+            "text": "Fry the doubanjiang in the oil until the oil is red.",
+            "timer": 1
+          },
+          {
+            "text": "Add the pork and fry until cooked through and starting to crisp. Add the garlic, ginger, sake and soy sauce and cook dry.",
+            "timer": 6
+          },
+          {
+            "text": "Bring the stock to a boil, turn to low and add the soy milk. Heat until steaming, not boiling.",
+            "timer": 4
+          },
+          {
+            "text": "Boil the noodles, adding the bok choy for the last minute. Drain.",
+            "timer": 3
+          },
+          {
+            "text": "Whisk a splash of hot soup into each bowl of tare first, then the rest. Add noodles, pork, bok choy, scallions, peanuts, Sichuan pepper and chili oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/tantanmen/"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Abura Soba",
+      "jp": "油そば",
+      "region": "Tokyo",
+      "description": "No soup. Hot thick noodles tossed in soy, oyster sauce and lard, with vinegar and chili oil added at the table.",
+      "broth": "dry",
+      "spice": 1,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "egg",
+        "nori",
+        "menma",
+        "scallion"
+      ],
+      "tone": "dry",
+      "tip": "Start with one circle each of vinegar and chili oil per bowl, then adjust.",
+      "full": {
+        "serves": 2,
+        "active": 15,
+        "total": 15,
+        "groups": [
+          {
+            "name": "Tare",
+            "items": [
+              "4 tsp|soy sauce",
+              "4 tsp|oyster sauce",
+              "2 tsp|rice vinegar",
+              "2 tsp|sesame oil",
+              "2 tsp|lard",
+              "1 tsp|garlic|grated",
+              "0.5 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "300 g|thick ramen noodles",
+              "4 slices|chashu pork|see Basics",
+              "2|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "|menma",
+              "|shredded nori",
+              "3|scallions|thinly sliced",
+              "1 tbsp|ground sesame seeds"
+            ]
+          },
+          {
+            "name": "At the table",
+            "items": [
+              "|rice vinegar",
+              "|chili oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Divide everything for the tare between two bowls and mix."
+          },
+          {
+            "text": "Boil the noodles until fully cooked. Do not rinse them, because the starch helps the sauce stick.",
+            "timer": 5
+          },
+          {
+            "text": "Warm the bowls over the noodle pot or in the microwave for a few seconds."
+          },
+          {
+            "text": "Drain the noodles very well, add to the bowls and toss right away until glossy."
+          },
+          {
+            "text": "Top with chashu, egg, menma, nori, scallions and sesame. Add a circle of vinegar and a circle of chili oil, then mix from the bottom."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/abura-soba/"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Mazemen",
+      "jp": "まぜ麺",
+      "region": "Nagoya style",
+      "description": "Brothless mixed noodles with spicy pork, garlic chives, fish powder and a raw egg yolk that becomes the sauce.",
+      "broth": "dry",
+      "spice": 2,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "mince",
+        "yolk",
+        "chives",
+        "nori",
+        "scallion"
+      ],
+      "tone": "dry",
+      "tip": "Raw yolk is not for everyone. If you are pregnant, very young, elderly or unwell, use a soft-boiled egg made from a pasteurized one, or a fully cooked egg. Finish the leftover sauce with a spoon of rice.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Spicy pork",
+            "items": [
+              "1 tsp|sesame oil",
+              "2|garlic cloves|grated",
+              "1 tsp|ginger|grated",
+              "1|dried chili|sliced",
+              "150 g|ground pork",
+              "1 tsp|doubanjiang|chili bean paste",
+              "50 ml|dashi or water",
+              "1.5 tbsp|sake",
+              "1 tbsp|oyster sauce",
+              "0.5 tbsp|sugar"
+            ]
+          },
+          {
+            "name": "Tare",
+            "items": [
+              "1.5 tbsp|soy sauce",
+              "2 tsp|sesame oil",
+              "1 tsp|rice vinegar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "300 g|thick ramen noodles",
+              "2|egg yolks|pasteurized if possible",
+              "30 g|garlic chives|chopped",
+              "2|scallions|thinly sliced",
+              "2 tbsp|bonito flakes|crushed to powder",
+              "|shredded nori",
+              "1|garlic clove|grated"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Warm the sesame oil, garlic, ginger and chili on low until fragrant.",
+            "timer": 1
+          },
+          {
+            "text": "Add the pork and doubanjiang and fry until cooked through.",
+            "timer": 5
+          },
+          {
+            "text": "Add the dashi, sake, oyster sauce and sugar. Simmer until glossy and almost dry.",
+            "timer": 5
+          },
+          {
+            "text": "Divide the tare between two bowls."
+          },
+          {
+            "text": "Boil the noodles, drain, then stir them hard in the dry pot for a few seconds to rough up the surface.",
+            "timer": 6
+          },
+          {
+            "text": "Toss the noodles in the tare. Put the pork in the middle and arrange the chives, scallions, bonito powder, nori and garlic around it. Drop a yolk on the pork."
+          },
+          {
+            "text": "Mix everything very well before the first bite."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/?p=13429"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Tanmen",
+      "jp": "タンメン",
+      "region": "Tokyo and Yokohama",
+      "description": "A pile of stir-fried cabbage, bean sprouts and pork on clear salty soup. The vegetable ramen.",
+      "broth": "shio",
+      "spice": 0,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "cabbage",
+        "sprouts",
+        "mushroom",
+        "mince",
+        "chives"
+      ],
+      "tone": "clear",
+      "tip": "Dry the vegetables well. Wet ones steam and go limp.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Stir-fry",
+            "items": [
+              "1 tbsp|lard or oil",
+              "150 g|pork belly|thinly sliced",
+              "2|garlic cloves|sliced",
+              "10 g|ginger|cut in matchsticks",
+              "40 g|carrot|thinly sliced",
+              "150 g|cabbage|in bite-size pieces",
+              "5 g|dried wood ear mushrooms|soaked",
+              "150 g|bean sprouts",
+              "30 g|garlic chives|cut long"
+            ]
+          },
+          {
+            "name": "Soup",
+            "items": [
+              "700 ml|unsalted chicken stock",
+              "1.5 tbsp|sake",
+              "1.5 tsp|fine sea salt",
+              "1 tsp|light soy sauce",
+              "0.5 tsp|oyster sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thick ramen noodles|about 130 g fresh or 90 g dried each",
+              "|white pepper",
+              "|sesame oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cut and measure everything first. The cooking is very fast."
+          },
+          {
+            "text": "Fry the pork in the lard over high heat until the edges are crisp.",
+            "timer": 3
+          },
+          {
+            "text": "Add the garlic and ginger, then the carrot, cabbage and wood ear. Toss over the highest heat.",
+            "timer": 1.5
+          },
+          {
+            "text": "Pour in the stock, sake, salt, soy sauce and oyster sauce. Bring to a boil.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles in a second pot.",
+            "timer": 3
+          },
+          {
+            "text": "Add the bean sprouts and chives to the soup.",
+            "timer": 0.5
+          },
+          {
+            "text": "Drain the noodles into bowls, pour the soup over and pile the vegetables high. Finish with white pepper and a few drops of sesame oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/tanmen/"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Taiwan Ramen",
+      "jp": "台湾ラーメン",
+      "region": "Nagoya",
+      "description": "Fiery chili and garlic pork on a thin soy broth. Invented by a Taiwanese cook in Nagoya, and not a dish from Taiwan.",
+      "broth": "shoyu",
+      "spice": 3,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "mince",
+        "chives",
+        "chili",
+        "sprouts"
+      ],
+      "tone": "red",
+      "tip": "Too hot? Use one chili and take the seeds out. Shops call the mild version American.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 45,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "400 ml|water",
+              "1|dried shiitake",
+              "5 g|kombu",
+              "300 ml|unsalted chicken stock",
+              "2.5 tbsp|soy sauce",
+              "1 tsp|oyster sauce"
+            ]
+          },
+          {
+            "name": "Spicy pork",
+            "items": [
+              "1 tbsp|sesame oil",
+              "3|garlic cloves|chopped",
+              "1 tsp|ginger|grated",
+              "4|dried red chilies|roughly chopped",
+              "150 g|ground pork",
+              "0.5 tbsp|doubanjiang|chili bean paste",
+              "1 tbsp|sake"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thin ramen noodles|about 130 g fresh or 90 g dried each",
+              "50 g|garlic chives|cut long",
+              "100 g|bean sprouts"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Soak the shiitake and kombu in the water.",
+            "timer": 20
+          },
+          {
+            "text": "Fry the garlic, ginger and chilies in the sesame oil on low until fragrant. Open a window.",
+            "timer": 1
+          },
+          {
+            "text": "Turn up the heat, add the pork and fry until browned and cooked through. Add the doubanjiang and sake and cook for another minute.",
+            "timer": 6
+          },
+          {
+            "text": "Heat the kombu water and remove the kombu just before it boils."
+          },
+          {
+            "text": "Add the chicken stock, soy sauce and oyster sauce. Stir in half the pork and simmer.",
+            "timer": 5
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Drop the bean sprouts and chives into the soup.",
+            "timer": 0.5
+          },
+          {
+            "text": "Pour the soup over the noodles and top with the rest of the pork."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/?p=2441",
+        "https://dinnerbydennis.com/?p=1592"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Vegan Ramen",
+      "jp": "ヴィーガンラーメン",
+      "region": "Modern",
+      "description": "Deep mushroom and kelp broth with miso and roasted vegetables. No meat, fish, egg or dairy.",
+      "broth": "miso",
+      "spice": 1,
+      "level": "easy",
+      "vegetarian": true,
+      "toppings": [
+        "tofu",
+        "mushroom",
+        "corn",
+        "greens",
+        "scallion"
+      ],
+      "tone": "cloudy",
+      "tip": "Browning the onion and tomato paste properly is what replaces the meat. Take your time there.",
+      "full": {
+        "serves": 2,
+        "active": 35,
+        "total": 65,
+        "groups": [
+          {
+            "name": "Dashi",
+            "items": [
+              "850 ml|water",
+              "10 g|kombu",
+              "15 g|dried shiitake"
+            ]
+          },
+          {
+            "name": "Soup base",
+            "items": [
+              "1 tbsp|sesame oil",
+              "1|onion|finely chopped",
+              "3|garlic cloves|grated",
+              "1 tbsp|ginger|grated",
+              "1 tbsp|tomato paste",
+              "60 g|miso|check that it has no fish dashi",
+              "1 tbsp|soy sauce",
+              "1 tbsp|tahini",
+              "1 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|egg-free ramen noodles|check the label",
+              "200 g|firm tofu|pressed and cubed",
+              "150 g|mushrooms|torn",
+              "1 tbsp|oil",
+              "1 tbsp|soy sauce",
+              "60 g|corn",
+              "1|bok choy|halved",
+              "2|scallions|thinly sliced",
+              "|chili oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Soak the kombu and shiitake in the water.",
+            "timer": 30
+          },
+          {
+            "text": "Heat slowly and take the kombu out just before it boils."
+          },
+          {
+            "text": "Simmer the shiitake, then lift them out and slice them for topping.",
+            "timer": 10
+          },
+          {
+            "text": "Fry the tofu and fresh mushrooms in the oil over high heat until browned. Finish with the soy sauce.",
+            "timer": 8
+          },
+          {
+            "text": "In a pot, cook the onion in the sesame oil until brown at the edges.",
+            "timer": 8
+          },
+          {
+            "text": "Add the garlic, ginger and tomato paste and fry until dark.",
+            "timer": 2
+          },
+          {
+            "text": "Stir in the miso, soy sauce, tahini and sugar, then whisk in the dashi. Simmer gently.",
+            "timer": 5
+          },
+          {
+            "text": "Boil the noodles, adding the bok choy for the last minute.",
+            "timer": 3
+          },
+          {
+            "text": "Combine in bowls and top with tofu, mushrooms, corn, bok choy, scallions and chili oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 22,
+      "name": "Tonyu Ramen",
+      "jp": "豆乳ラーメン",
+      "region": "Modern",
+      "description": "Creamy soy milk broth with sesame and white miso. Comforting, fast and vegan as written.",
+      "broth": "miso",
+      "spice": 1,
+      "level": "easy",
+      "vegetarian": true,
+      "toppings": [
+        "tofu",
+        "greens",
+        "corn",
+        "chili",
+        "seeds"
+      ],
+      "tone": "creamy",
+      "tip": "If it splits, it is still fine to eat. Run a stick blender through it.",
+      "full": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "1 tbsp|sesame oil",
+              "2|garlic cloves|grated",
+              "1 tsp|ginger|grated",
+              "2|scallion whites|chopped",
+              "350 ml|kombu-shiitake dashi|see Basics",
+              "350 ml|unsweetened soy milk|plain, with nothing added",
+              "50 g|white miso|check that it has no fish dashi",
+              "1 tbsp|tahini or sesame paste",
+              "1 tbsp|soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|ramen noodles|egg-free to keep it vegan",
+              "150 g|silken tofu|in spoonfuls",
+              "1|bok choy|quartered",
+              "60 g|corn",
+              "|chili oil",
+              "|sesame seeds"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Warm the sesame oil, garlic, ginger and scallion whites on low until soft.",
+            "timer": 2
+          },
+          {
+            "text": "Add the dashi, bring to a simmer, then turn the heat to low.",
+            "timer": 3
+          },
+          {
+            "text": "Whisk the miso, tahini and soy sauce with a ladle of the hot dashi until smooth, then stir it back in."
+          },
+          {
+            "text": "Add the soy milk and heat until it steams. Do not boil, or it will split.",
+            "timer": 3
+          },
+          {
+            "text": "Boil the noodles, adding the bok choy for the last minute.",
+            "timer": 3
+          },
+          {
+            "text": "Put noodles in the bowls, pour over the soup and top with tofu, bok choy, corn, sesame and chili oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 23,
+      "name": "Champon",
+      "jp": "長崎ちゃんぽん",
+      "region": "Nagasaki",
+      "description": "Pork, seafood and vegetables fried in lard, with fat noodles cooked right in the milky soup. One pot, very filling.",
+      "broth": "pork",
+      "spice": 0,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "shrimp",
+        "cabbage",
+        "naruto",
+        "sprouts",
+        "corn"
+      ],
+      "tone": "creamy",
+      "tip": "The noodles cook in the soup, so taste for salt at the end.",
+      "full": {
+        "serves": 2,
+        "active": 25,
+        "total": 30,
+        "groups": [
+          {
+            "name": "Stir-fry",
+            "items": [
+              "2 tsp|lard",
+              "100 g|pork belly|thinly sliced",
+              "200 g|shrimp and squid|or a seafood mix",
+              "1|garlic clove|chopped",
+              "1 tsp|ginger|grated",
+              "50 g|onion|sliced",
+              "30 g|carrot|thinly sliced",
+              "100 g|cabbage|chopped",
+              "100 g|bean sprouts",
+              "8 slices|kamaboko or narutomaki",
+              "20 g|corn"
+            ]
+          },
+          {
+            "name": "Soup",
+            "items": [
+              "600 ml|unsalted chicken or pork stock",
+              "1 tbsp|sake",
+              "1.5 tbsp|soy sauce",
+              "1 tsp|oyster sauce",
+              "1 tsp|salt",
+              "120 ml|milk or unsweetened soy milk"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "280 g|thick champon or ramen noodles|parboiled if raw",
+              "|white pepper",
+              "|sesame oil"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Pat the seafood dry and have everything cut."
+          },
+          {
+            "text": "Sear the pork in the lard over high heat.",
+            "timer": 2
+          },
+          {
+            "text": "Add the seafood and cook until just opaque. Take the pork and seafood out.",
+            "timer": 2
+          },
+          {
+            "text": "Fry the garlic, ginger, onion and carrot, then the cabbage, kamaboko and corn.",
+            "timer": 2
+          },
+          {
+            "text": "Add the stock, sake, soy sauce, oyster sauce and salt. Bring to a boil.",
+            "timer": 3
+          },
+          {
+            "text": "If your noodles are raw, boil them separately until half done and drain. Add the noodles to the soup and simmer.",
+            "timer": 3
+          },
+          {
+            "text": "Turn the heat down, add the milk, bean sprouts, pork and seafood, and heat through without boiling.",
+            "timer": 1
+          },
+          {
+            "text": "Lift the noodles into bowls, ladle over the soup and pile everything on top. Finish with white pepper and sesame oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": [
+        "https://sudachirecipes.com/?p=7332",
+        "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3351/index.html"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Instant Ramen Upgrade",
+      "jp": "インスタントラーメン",
+      "region": "Your kitchen, midnight",
+      "description": "A packet of instant noodles turned into a real dinner with an egg, garlic and greens.",
+      "broth": "other",
+      "spice": 1,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "egg",
+        "greens",
+        "butter",
+        "scallion",
+        "corn"
+      ],
+      "tone": "wave",
+      "tip": "Half the packet plus miso and garlic tastes better than the whole packet, and has less salt.",
+      "full": {
+        "serves": 1,
+        "active": 10,
+        "total": 10,
+        "groups": [
+          {
+            "name": "Pot",
+            "items": [
+              "1 pack|instant ramen",
+              "450 ml|water",
+              "1 tsp|sesame oil",
+              "1|garlic clove|sliced",
+              "1|scallion|white and green separated",
+              "1 tsp|miso",
+              "1|egg",
+              "60 g|spinach or cabbage"
+            ]
+          },
+          {
+            "name": "Finish",
+            "items": [
+              "1 tsp|butter",
+              "30 g|corn",
+              "|chili oil",
+              "|leftover meat or tofu"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the garlic and scallion white in the sesame oil until golden.",
+            "timer": 1
+          },
+          {
+            "text": "Add the water and half the seasoning packet. Bring to a boil."
+          },
+          {
+            "text": "Add the noodles. After a minute, loosen them and crack the egg in at the side. Do not stir.",
+            "timer": 2.5
+          },
+          {
+            "text": "Add the greens and cover until the egg white is set.",
+            "timer": 1
+          },
+          {
+            "text": "Turn off the heat. Stir in the miso, then taste. Add more of the packet only if it needs it."
+          },
+          {
+            "text": "Slide into a bowl and top with butter, corn, scallion greens, chili oil and any leftovers."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 25,
+      "name": "Creamy Miso Tonkotsu",
+      "jp": "味噌豚骨ラーメン",
+      "region": "Fusion",
+      "description": "White pork bone broth with toasted miso stirred in at the end. The heaviest bowl here.",
+      "broth": "miso",
+      "spice": 1,
+      "level": "hard",
+      "vegetarian": false,
+      "toppings": [
+        "chashu",
+        "corn",
+        "butter",
+        "egg",
+        "scallion"
+      ],
+      "tone": "creamy",
+      "tip": "Whisk the miso in off the boil. Boiling kills its aroma.",
+      "full": {
+        "serves": 4,
+        "active": 90,
+        "total": 790,
+        "groups": [
+          {
+            "name": "Broth",
+            "items": [
+              "1000 g|pork trotters|split by the butcher",
+              "1000 g|pork leg or neck bones|cut into pieces",
+              "4000 ml|water|plus more for topping up",
+              "1|onion|halved",
+              "1|garlic head|halved across",
+              "30 g|ginger|sliced"
+            ]
+          },
+          {
+            "name": "Miso tare",
+            "items": [
+              "120 g|red miso",
+              "50 g|white miso",
+              "2 tbsp|sake",
+              "2 tbsp|mirin",
+              "4|garlic cloves|grated",
+              "2 tsp|ginger|grated",
+              "1 tbsp|tahini",
+              "1 tsp|doubanjiang|chili bean paste",
+              "1 tbsp|lard"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "4 portions|thick wavy noodles|about 130 g fresh or 90 g dried each",
+              "8 slices|chashu pork|see Basics",
+              "4|ramen eggs|see Basics, or 7-minute boiled eggs",
+              "160 g|corn",
+              "4 tbsp|butter",
+              "3|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Cover the trotters and bones with cold water and bring to a hard boil. Boil until the foam stops rising.",
+            "timer": 15
+          },
+          {
+            "text": "Drain. Scrub off all the dark bits under running water, including between the toes, and wash the pot. Dirty bones make grey broth."
+          },
+          {
+            "text": "Return the bones to the pot with the measured fresh water. Boil hard with the lid slightly open. The rolling boil is what turns it white. Stir the bottom now and then, and top up with boiling water so the bones stay covered.",
+            "timer": 600
+          },
+          {
+            "text": "Add the onion, garlic and ginger. Keep boiling, and stop topping up so the broth gets thick.",
+            "timer": 120
+          },
+          {
+            "text": "Strain through a fine sieve, pressing on the solids. You need about 320 ml of broth per bowl. Thin with hot water or boil down to get there, then whisk hard or use a stick blender until creamy."
+          },
+          {
+            "text": "Fry the garlic, ginger and doubanjiang in the lard on low.",
+            "timer": 1
+          },
+          {
+            "text": "Add both misos, the sake, mirin and tahini. Stir until thick and toasty.",
+            "timer": 4
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 3
+          },
+          {
+            "text": "For each bowl, whisk about 45 g (2½ tablespoons) of miso tare with a ladle of broth, then add the rest of the broth. Add noodles, chashu, egg, corn, scallions and butter."
+          }
+        ]
+      },
+      "quick": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "500 ml|unsalted pork stock",
+              "200 ml|unsweetened soy milk",
+              "1 tbsp|lard",
+              "2|garlic cloves|grated",
+              "2 tsp|powdered gelatin",
+              "75 g|miso|red and white",
+              "1 tbsp|tahini",
+              "1 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thick wavy noodles|about 130 g fresh or 90 g dried each",
+              "2|soft-boiled eggs",
+              "80 g|corn",
+              "2 tbsp|butter",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Sprinkle the gelatin over the cold stock and leave it for a few minutes."
+          },
+          {
+            "text": "Fry the garlic in the lard, then add the miso, tahini and sugar and toast them.",
+            "timer": 2
+          },
+          {
+            "text": "Whisk in the stock and simmer.",
+            "timer": 5
+          },
+          {
+            "text": "Turn to low, add the soy milk and heat until steaming. Blend.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 3
+          },
+          {
+            "text": "Combine in bowls with egg, corn, butter and scallions."
+          }
+        ]
+      },
+      "sources": [
+        "https://norecipes.com/tonkotsu-ramen-recipe/",
+        "https://japan.recipetineats.com/home-made-miso-ramen/"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Wakame Ramen",
+      "jp": "わかめラーメン",
+      "region": "Home style",
+      "description": "A light soy and kelp soup buried under a heap of silky wakame seaweed. Vegetarian and quick.",
+      "broth": "shoyu",
+      "spice": 0,
+      "level": "easy",
+      "vegetarian": true,
+      "toppings": [
+        "wakame",
+        "scallion",
+        "seeds",
+        "menma"
+      ],
+      "tone": "clear",
+      "tip": "Add the wakame at the very end. It turns slimy if it cooks.",
+      "full": {
+        "serves": 2,
+        "active": 15,
+        "total": 20,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "750 ml|kombu-shiitake dashi|see Basics",
+              "3.5 tbsp|soy sauce",
+              "1 tbsp|mirin",
+              "1 tbsp|sake",
+              "0.5 tsp|salt"
+            ]
+          },
+          {
+            "name": "Aroma oil",
+            "items": [
+              "1.5 tbsp|sesame oil",
+              "1|garlic clove|sliced",
+              "1|scallion white|chopped"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|thin ramen noodles",
+              "10 g|dried wakame",
+              "|menma",
+              "2|scallions|thinly sliced",
+              "1 tbsp|toasted sesame seeds"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Soak the wakame in cold water, then squeeze it dry. It grows about ten times bigger.",
+            "timer": 5
+          },
+          {
+            "text": "Warm the sesame oil with the garlic and scallion white on low until pale gold.",
+            "timer": 3
+          },
+          {
+            "text": "Bring the dashi, mirin and sake to a boil. Add the soy sauce and salt, then turn off the heat.",
+            "timer": 2
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Combine in bowls, cover with wakame and finish with menma, scallions, sesame and the aroma oil."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 27,
+      "name": "Curry Ramen",
+      "jp": "カレーラーメン",
+      "region": "Tokyo style",
+      "description": "Lighter than the Muroran bowl. Soy sauce broth spiked with curry powder, onions and pork.",
+      "broth": "other",
+      "spice": 2,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "mince",
+        "greens",
+        "scallion",
+        "corn"
+      ],
+      "tone": "dark",
+      "tip": "Toast the curry powder in the fat. Straight into soup it tastes dusty.",
+      "full": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "1 tbsp|oil",
+              "1|onion|sliced",
+              "150 g|pork belly or shoulder|thinly sliced",
+              "1|garlic clove|grated",
+              "1 tsp|ginger|grated",
+              "1.5 tbsp|Japanese curry powder",
+              "500 ml|unsalted chicken stock",
+              "250 ml|dashi",
+              "3.5 tbsp|soy sauce",
+              "1 tbsp|mirin",
+              "1 tsp|sugar"
+            ]
+          },
+          {
+            "name": "To thicken",
+            "items": [
+              "1 tbsp|potato starch or cornstarch",
+              "2 tbsp|cold water"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium-thick ramen noodles|about 130 g fresh or 90 g dried each",
+              "60 g|spinach|blanched",
+              "40 g|corn",
+              "2|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the onion in the oil until soft and golden.",
+            "timer": 6
+          },
+          {
+            "text": "Add the pork and fry until no longer pink. Add the garlic and ginger.",
+            "timer": 3
+          },
+          {
+            "text": "Add the curry powder and toast it.",
+            "timer": 0.5
+          },
+          {
+            "text": "Add the stock, dashi, soy sauce, mirin and sugar. Simmer.",
+            "timer": 6
+          },
+          {
+            "text": "Mix the starch and cold water, stir it in and boil until lightly thickened.",
+            "timer": 1
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 3
+          },
+          {
+            "text": "Combine in bowls and top with spinach, corn and scallions."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 28,
+      "name": "Green Curry Ramen",
+      "jp": "グリーンカレーラーメン",
+      "region": "Fusion",
+      "description": "Thai green curry as a noodle soup, with chicken, coconut milk, lime and basil. Not traditional, but very good.",
+      "broth": "other",
+      "spice": 3,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "chicken",
+        "herbs",
+        "lemon",
+        "chili",
+        "mushroom"
+      ],
+      "tone": "wave",
+      "tip": "Curry pastes vary a lot in heat and salt. Start with two thirds of it and half the fish sauce.",
+      "full": {
+        "serves": 2,
+        "active": 20,
+        "total": 25,
+        "groups": [
+          {
+            "name": "Soup",
+            "items": [
+              "1 tbsp|oil",
+              "3 tbsp|Thai green curry paste|check for shrimp if you avoid it",
+              "250 ml|coconut milk",
+              "450 ml|unsalted chicken stock",
+              "250 g|chicken thigh|sliced",
+              "100 g|mushrooms|sliced",
+              "80 g|green beans|cut short",
+              "1.5 tbsp|fish sauce",
+              "2 tsp|sugar"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "2 portions|medium ramen noodles|about 130 g fresh or 90 g dried each",
+              "1|lime|half juiced, half in wedges",
+              "|Thai or regular basil",
+              "|cilantro",
+              "1|fresh chili|sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Fry the curry paste in the oil over medium heat.",
+            "timer": 1
+          },
+          {
+            "text": "Add a third of the coconut milk and cook until the oil separates.",
+            "timer": 3
+          },
+          {
+            "text": "Add the chicken and stir to coat, then the stock and remaining coconut milk. Simmer until the chicken is cooked through.",
+            "timer": 8
+          },
+          {
+            "text": "Add the mushrooms and green beans.",
+            "timer": 3
+          },
+          {
+            "text": "Season with fish sauce, sugar and lime juice. It should be salty, sour and a bit sweet."
+          },
+          {
+            "text": "Boil the noodles and drain.",
+            "timer": 2
+          },
+          {
+            "text": "Combine in bowls and top with basil, cilantro, chili and lime wedges."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    },
+    {
+      "id": 29,
+      "name": "Carbonara Ramen",
+      "jp": "カルボナーラ麺",
+      "region": "Fusion",
+      "description": "Ramen noodles in egg, cheese and bacon sauce with plenty of black pepper. No cream needed.",
+      "broth": "dry",
+      "spice": 0,
+      "level": "easy",
+      "vegetarian": false,
+      "toppings": [
+        "bacon",
+        "yolk",
+        "cheese",
+        "scallion"
+      ],
+      "tone": "dry",
+      "tip": "Scrambled eggs mean the pan was too hot. Keep the heat off after the bacon. The egg is only lightly cooked, so use pasteurized eggs for anyone pregnant, very young, elderly or unwell.",
+      "full": {
+        "serves": 2,
+        "active": 15,
+        "total": 15,
+        "groups": [
+          {
+            "name": "Sauce",
+            "items": [
+              "2|egg yolks|pasteurized if possible",
+              "1|whole egg",
+              "50 g|Parmesan or Pecorino|finely grated",
+              "1 tsp|black pepper|coarsely ground",
+              "1 tsp|soy sauce"
+            ]
+          },
+          {
+            "name": "Bowl",
+            "items": [
+              "100 g|bacon or pancetta|chopped",
+              "1|garlic clove|smashed",
+              "2 portions|medium ramen noodles|about 130 g fresh or 90 g dried each",
+              "|extra cheese",
+              "1|scallions|thinly sliced"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "text": "Whisk the yolks, egg, cheese, pepper and soy sauce into a thick paste."
+          },
+          {
+            "text": "Cook the bacon with the garlic, starting in a cold pan, until crisp. Throw out the garlic. Turn off the heat.",
+            "timer": 7
+          },
+          {
+            "text": "Boil the noodles. Save a cup of the water, then drain.",
+            "timer": 2.5
+          },
+          {
+            "text": "Toss the noodles in the warm bacon pan, off the heat."
+          },
+          {
+            "text": "Wait half a minute so the pan is not too hot. Add the egg mix and a splash of noodle water, and toss fast until glossy. Add more water if it gets tight.",
+            "timer": 0.5
+          },
+          {
+            "text": "Serve at once with more cheese, pepper and scallions."
+          }
+        ]
+      },
+      "quick": null,
+      "sources": []
+    }
+  ],
+  "basics": [
+    {
+      "slug": "chashu",
+      "name": "Chashu Pork",
+      "blurb": "Soft braised pork belly. Makes about 16 slices.",
+      "art": "chashu",
+      "serves": 8,
+      "active": 30,
+      "total": 360,
+      "groups": [
+        {
+          "name": "Pork",
+          "items": [
+            "800 g|pork belly|in one piece, rolled and tied if you like",
+            "1 tbsp|oil"
+          ]
+        },
+        {
+          "name": "Braise",
+          "items": [
+            "120 ml|soy sauce",
+            "120 ml|sake",
+            "60 ml|mirin",
+            "2 tbsp|sugar",
+            "400 ml|water",
+            "20 g|ginger|sliced",
+            "2|scallions",
+            "3|garlic cloves"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Brown the pork on every side in the oil.",
+          "timer": 10
+        },
+        {
+          "text": "Put it in a snug pot with everything for the braise. Bring to a simmer, cover and cook on low, turning every 30 minutes, until a skewer slides in easily.",
+          "timer": 120
+        },
+        {
+          "text": "Cool it in the liquid, then chill in the fridge for at least 3 hours. Cold pork slices cleanly."
+        },
+        {
+          "text": "Slice thickly. Warm the slices in a hot pan or under a broiler until the edges catch."
+        },
+        {
+          "text": "Keep the liquid. It is perfect for ramen eggs, or for seasoning tare."
+        }
+      ]
+    },
+    {
+      "slug": "egg",
+      "name": "Ramen Eggs",
+      "blurb": "Ajitama. Jammy yolk, seasoned white.",
+      "art": "egg",
+      "serves": 4,
+      "active": 15,
+      "total": 500,
+      "groups": [
+        {
+          "name": "Eggs",
+          "items": [
+            "4|eggs|straight from the fridge"
+          ]
+        },
+        {
+          "name": "Marinade",
+          "items": [
+            "100 ml|soy sauce|or leftover chashu liquid",
+            "100 ml|mirin",
+            "200 ml|water"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Boil the mirin for a minute, add the soy sauce and water, and let it cool.",
+          "timer": 1
+        },
+        {
+          "text": "Lower the eggs into boiling water. Stir gently for the first minute so the yolks sit in the middle.",
+          "timer": 6.5
+        },
+        {
+          "text": "Move them straight to ice water.",
+          "timer": 5
+        },
+        {
+          "text": "Peel under water, then put them in a bag with the cold marinade. Press out the air."
+        },
+        {
+          "text": "Chill for 8 to 12 hours. Eat within 3 days, and throw the marinade away after."
+        }
+      ]
+    },
+    {
+      "slug": "chicken-oil",
+      "name": "Chicken Oil",
+      "blurb": "Chiyu. A spoon of this makes a bowl taste like a shop made it.",
+      "art": "oil",
+      "serves": 8,
+      "active": 10,
+      "total": 45,
+      "groups": [
+        {
+          "name": "Oil",
+          "items": [
+            "300 g|chicken skin and fat",
+            "60 ml|water",
+            "1|scallion",
+            "2 slices|ginger"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Put everything in a small pan on low. The water stops it burning and cooks away.",
+          "timer": 35
+        },
+        {
+          "text": "Strain. Eat the crispy skin with salt."
+        },
+        {
+          "text": "Keeps for 2 weeks in the fridge, or 3 months in the freezer."
+        }
+      ]
+    },
+    {
+      "slug": "black-garlic-oil",
+      "name": "Black Garlic Oil",
+      "blurb": "Mayu. Smoky and a little bitter, made for tonkotsu.",
+      "art": "oil",
+      "serves": 8,
+      "active": 20,
+      "total": 20,
+      "groups": [
+        {
+          "name": "Oil",
+          "items": [
+            "60 ml|neutral oil or lard",
+            "8|garlic cloves|finely chopped",
+            "60 ml|sesame oil",
+            "1 pinch|salt"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fry the garlic in the neutral oil on low, stirring all the time, until golden.",
+          "timer": 6
+        },
+        {
+          "text": "Keep going until it is very dark brown. Take it off the heat just before it goes black, since it keeps cooking.",
+          "timer": 4
+        },
+        {
+          "text": "Cool, add the sesame oil and salt, and blend until smooth."
+        },
+        {
+          "text": "Use about a teaspoon per bowl. Keeps for a week in the fridge. Do not store it at room temperature."
+        }
+      ]
+    },
+    {
+      "slug": "dashi",
+      "name": "Kombu-Shiitake Dashi",
+      "blurb": "The vegan stock behind the lighter bowls. Makes about 1 litre.",
+      "art": "kombu",
+      "serves": 3,
+      "active": 5,
+      "total": 65,
+      "groups": [
+        {
+          "name": "Dashi",
+          "items": [
+            "1100 ml|water|soft or filtered is best",
+            "15 g|kombu",
+            "15 g|dried shiitake"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Soak the kombu and shiitake in the cold water, or leave overnight in the fridge.",
+          "timer": 30
+        },
+        {
+          "text": "Heat on low until small bubbles show, then take out the kombu.",
+          "timer": 15
+        },
+        {
+          "text": "Simmer the shiitake, then strain. Slice them and use as a topping.",
+          "timer": 15
+        },
+        {
+          "text": "For regular dashi with fish, add 20 g of bonito flakes per litre off the heat, wait 3 minutes and strain."
+        }
+      ]
+    }
+  ]
+}

@@ -1,61 +1,28 @@
-import React from "react";
+import { Doodle } from "../art/toppings";
+import { useTitle } from "../components/Layout";
+import { photos, recipes } from "../data/recipes";
 
 export const AboutPage = () => {
+  useTitle("About");
   return (
-    <div className="min-vh-100 d-flex align-items-center justify-content-center p-4 bg-light">
-      <div
-        className="card shadow-lg rounded-4"
-        style={{ maxWidth: "800px", width: "100%" }}
-      >
-        <div className="card-body p-5">
-          <h1 className="card-title h2 mb-4 text-dark">About Ramenew</h1>
-          <p className="text-muted mb-4">
-            Ramenew is a passion project built purely for learning and
-            exploration. It is <strong>not a commercial product</strong>, nor is
-            it intended to cause harm or infringe on any rights. The goal of
-            this project is to experiment with modern web technologies, machine
-            learning models, and data representation techniques — while keeping
-            everything simple, transparent, and open for learning.
-          </p>
-
-          <h2 className="h4 text-dark mb-3">Tech Stack</h2>
-          <ul className="text-muted mb-4">
-            <li>Frontend: React + TypeScript + Bootstrap</li>
-            <li>Backend: Python (Flask)</li>
-            <li>Vectorization: Converted all content into vector embeddings</li>
-            <li>
-              Search & Matching: Used vector similarity methods for retrieval
-              (FAISS)
-            </li>
-            <li>
-              Model: Powered by a Python ML model for embeddings and matching
-            </li>
-          </ul>
-
-          <h2 className="h4 text-dark mb-3">Why This Project?</h2>
-          <p className="text-muted mb-4">
-            This project is a journey into the world of modern AI-powered web
-            applications. By converting everything into vectors and applying
-            similarity search, we explored how apps can retrieve information
-            intelligently. It’s also a practice ground for combining frontend
-            design with backend logic, bridging the gap between creativity and
-            computation.
-          </p>
-
-          <h2 className="h4 text-dark mb-3">Disclaimer</h2>
-          <p className="text-muted">
-            Ramenew is <strong>just a project</strong>. It is not commercial,
-            not monetized, and not intended to harm or replace any existing
-            work. The sole purpose is education and experimentation.
-          </p>
-
-          <p className="small text-secondary fst-italic mt-5">
-            If any image or material used here belongs to you and you would like
-            it removed, please feel free to contact me and I will remove it
-            immediately. Contact: sherpa.n471@gmail.com
-          </p>
-        </div>
-      </div>
+    <div className="prose">
+      <h1>About Ramenew</h1>
+      <p className="lead">Ramenew is a passion project, built to learn and to eat better ramen. It is not a commercial product and makes no money.</p>
+      <div className="doodles" aria-hidden="true">{["egg", "naruto", "chili", "shrimp", "mushroom"].map((k) => <Doodle key={k} kind={k} />)}</div>
+      <h2>How it works</h2>
+      <p>The site is React and TypeScript. Every bowl is drawn by code from its real toppings, so the egg you see is an egg you will cook. The logo is my own handwriting.</p>
+      <p>“Find by mood” runs on a small Python server. It turns your words into a vector with a sentence embedding model (all-MiniLM-L6-v2) and uses FAISS to find the ramen descriptions closest in meaning.</p>
+      <h2>About the recipes</h2>
+      <p>The amounts and methods were compared with published recipes, which are linked at the bottom of each page where they were used. Stoves, noodles and miso all differ, so taste as you go. Cook pork and chicken all the way through.</p>
+      <h2>Photo credits</h2>
+      <p>The photos come from Wikimedia Commons, under the licenses listed here. They were resized.</p>
+      <ul className="credits">
+        {recipes.filter((r) => photos[r.id]).map((r) => { const p = photos[r.id]; return (
+          <li key={r.id}>{r.name}: <a href={p.page}>{p.author}</a>, {p.licenseUrl ? <a href={p.licenseUrl}>{p.license}</a> : p.license}</li>
+        ); })}
+      </ul>
+      <h2>Contact</h2>
+      <p>If something here belongs to you and you want it removed, write to me and I will take it down: <a href="mailto:sherpa.n471@gmail.com">sherpa.n471@gmail.com</a></p>
     </div>
   );
 };

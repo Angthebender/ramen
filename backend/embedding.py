@@ -8,8 +8,9 @@ with open("recipes.json",encoding="utf-8") as f:
     recipes=json.load(f)
 
 for r in recipes:
-    desc = r.get("description", "")
-    emb = model.encode(desc, convert_to_numpy=True).astype("float32")
+    # name and tags help searches like "vegan" or "very spicy"
+    text = f"{r['name']}. {r.get('description', '')} {r.get('tags', '')}"
+    emb = model.encode(text, convert_to_numpy=True).astype("float32")
     r["embedding"] = emb.tolist()  # Convert vector to list of floats
 
 #open is used to open files and"w" means write and "r" means to read the file
